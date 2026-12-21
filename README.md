@@ -1,12 +1,16 @@
 # Trunkline
 
-A browser view of Claude Code sessions running on a Mac. I wanted to check which session needed my attention without switching between terminal windows.
+**Manage parallel Claude Code sessions from one browser workspace.** Start a session, follow live tool calls and see which task needs your input without cycling through terminal windows.
 
-**Status** · In development for macOS. This is a product walkthrough. The implementation is private.
+Trunkline runs on macOS. This public walkthrough covers the workflow and design. The source code stays private.
 
-## One session, two views
+## A workflow across three sessions
 
-Imagine a coding agent running a test suite while another edits a file. The session list shows what each is doing. Open one to follow its conversation, inspect tool calls and see the latest output.
+Suppose you’re changing an API. One Claude Code session works on the endpoint, a second runs tests and a third checks which callers need updating. You want to know where to step in.
+
+In Trunkline, you can scan all three sessions, open the failing test run and inspect its output while the other two continue. Each session keeps its own conversation and tool history. You decide how to divide the work and when to pass context between sessions.
+
+## Inside a session
 
 | What happens on the Mac | What the browser shows |
 | --- | --- |
@@ -28,8 +32,9 @@ flowchart LR
     B -->|Replaced on save| D
 ```
 
-## Scope
+## Roadmap
 
-Trunkline pairs a local Swift service with a browser interface. The scenarios above illustrate the workflow without exposing real session content.
+- **Claude Agent SDK migration** · Move session management into the local service so each session can run without a dedicated Terminal window. The goal is a lighter setup with fewer processes to manage.
+- **Agent swarms** · Let a group of agents divide a shared task, exchange findings and bring their work back together for review. Today the developer coordinates the sessions.
 
 [More projects](https://github.com/4areem)
