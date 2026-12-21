@@ -28,8 +28,8 @@ flowchart LR
     B -->|Replaced on save| D
 ```
 
-## My role
+## Scope
 
-I defined the product behavior and directed AI coding agents that implemented the Swift service and browser interface. The scenarios above illustrate the workflow without exposing real session content.
+Trunkline pairs a local Swift service with a browser interface. The scenarios above illustrate the workflow without exposing real session content.
 
 [More projects](https://github.com/4areem)
