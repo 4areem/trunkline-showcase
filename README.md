@@ -34,7 +34,11 @@ flowchart LR
 
 ## Roadmap
 
-- **Claude Agent SDK migration** · Move session management into the local service so each session can run without a dedicated Terminal window. The goal is a lighter setup with fewer processes to manage.
-- **Agent swarms** · Let a group of agents divide a shared task, exchange findings and bring their work back together for review. Today the developer coordinates the sessions.
+The main build supports parallel sessions, conversation search, and manual resume. If a Terminal window closes, you can still read the saved chat. Choosing **Resume** reopens the same conversation in its original folder with its saved settings.
+
+Two features are in development on separate branches.
+
+- **Claude Agent SDK** — The SDK build moves session control into the local service. It can resume a saved chat after a restart and preserve an unsent draft while session controls update.
+- **Agent swarms** — A browser view lets you follow a group of agents working on a shared task. The development build includes a handoff so you can review what each agent did.
 
 [More projects](https://github.com/4areem)
